@@ -127,7 +127,7 @@ export default function Footer() {
               <li className="flex gap-3 items-center">
                 <Phone className="w-4 h-4 text-blue-400 flex-shrink-0" />
                 <a href="tel:+18003548338" className="text-slate-400 hover:text-amber-400 text-sm transition-colors">
-                  +1 (800) ELITE-EDU
+                  +91 7290969141
                 </a>
               </li>
               <li className="flex gap-3 items-center">

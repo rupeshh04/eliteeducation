@@ -44,7 +44,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center gap-6">
             <span>📧 info@eliteeducation.com</span>
-            <span>📞 +1 (800) ELITE-EDU</span>
+            <span>📞 +91 7290969141</span>
           </div>
           <div className="flex items-center gap-4">
             <span>Mon–Sat: 9 AM – 6 PM</span>
@@ -143,7 +143,7 @@ export default function Navbar() {
           </div>
           <div className="text-xs text-slate-500 px-4 py-2 space-y-1">
             <p>📧 info@eliteeducation.com</p>
-            <p>📞 +1 (800) ELITE-EDU</p>
+            <p>📞 +91 7290969141</p>
           </div>
         </div>
       </div>
